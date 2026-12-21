@@ -5,11 +5,11 @@
 <p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://gg.tangping.icu/products/tencent-cloud-account?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_buy.png" alt="腾讯云前置账号 ¥50 立即购买" height="64"></a>
+  <a href="https://nbid666.com/products/tencent-cloud-account?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_buy.png" alt="腾讯云前置账号 ¥50 立即购买" height="64"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/categories/tencent-cloud?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_cat.png" alt="腾讯云账号分类" height="64"></a>
+  <a href="https://nbid666.com/categories/tencent-cloud?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_cat.png" alt="腾讯云账号分类" height="64"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/blog/tencent-cloud-front-account-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_guide.png" alt="查看腾讯云前置账号图文教程" height="64"></a>
+  <a href="https://nbid666.com/blog/tencent-cloud-front-account-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front"><img src="assets/btn_tc_guide.png" alt="查看腾讯云前置账号图文教程" height="64"></a>
 </p>
 
 <p align="center"><b>① 前置账号</b> ¥50 自动发货 ｜ <b>② 分类页</b> 全部腾讯云商品 ｜ <b>③ 图文教程</b> 验号步骤</p>
@@ -64,9 +64,9 @@
 
 **入口：**
 
-- [腾讯云前置账号 / IX 前置成品号 ¥50](https://gg.tangping.icu/products/tencent-cloud-account?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
-- [腾讯云账号分类页](https://gg.tangping.icu/categories/tencent-cloud?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
-- [更详细的图文说明](https://gg.tangping.icu/blog/tencent-cloud-front-account-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
+- [腾讯云前置账号 / IX 前置成品号 ¥50](https://nbid666.com/products/tencent-cloud-account?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
+- [腾讯云账号分类页](https://nbid666.com/categories/tencent-cloud?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
+- [更详细的图文说明](https://nbid666.com/blog/tencent-cloud-front-account-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tencent-cloud-front)
 
 > 免责声明：本仓库为经验整理；账号交易有风险，请遵守腾讯云服务条款，不要用于违规用途。
 
